@@ -28,9 +28,13 @@ Mô hình sử dụng **ESM-2** (Protein Language Model) để trích xuất đ�
 
 ## Cấu trúc repository
 ├── Classification of influenza viruses based on protein sequences using a deep learning model.pdf
+
 ├── virus classification.ipynb
+
 ├── EDA.ipynb
+
 ├── cleaned_protein_sequences.csv
+
 └── README.md
 
 ## Thành viên thực hiện
